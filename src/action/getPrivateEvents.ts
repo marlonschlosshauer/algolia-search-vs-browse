@@ -9,7 +9,6 @@ export const getPrivateEvents = async () => {
   let ttl = 3;
 
   do {
-    // @ts-expect-error I don't even know
     const data = await client.browse<AlgoliaEntry>({
       indexName: "prod_toubiz-entries",
       browseParams: {
