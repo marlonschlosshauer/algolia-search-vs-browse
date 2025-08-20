@@ -12,6 +12,7 @@ export const getPrivateEvents = async () => {
     const data = await client.browse<AlgoliaEntry>({
       indexName: "prod_toubiz-entries",
       browseParams: {
+        filters: `type: event AND language:de`,
         cursor: cursor,
       },
     });
